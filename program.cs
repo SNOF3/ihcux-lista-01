@@ -1,4 +1,17 @@
-using System;
+]/* * APLICAÇÃO DAS HEURÍSTICAS DE NIELSEN (Lista I - IHCux):
+ * * 1. Visibilidade do Status do Sistema (Heurística #1): 
+ * Implementada através de cabeçalhos informativos em cada etapa do console, 
+ * utilizando o padrão "[Passo X de 3]" para indicar o progresso atual do usuário.
+ * * 2. Controle e Liberdade do Usuário (Heurística #3): 
+ * Aplicada permitindo que o usuário digite "voltar" para retornar à etapa anterior 
+ * ou "cancelar" para encerrar o processo a qualquer momento, evitando a sensação 
+ * de estar "preso" no fluxo[cite: 30, 39].
+ * * 3. Ajuda aos usuários a reconhecerem, diagnosticarem e recuperarem-se de erros (Heurística #9): 
+ * Implementada com mensagens de erro específicas que explicam o problema (ex: código inválido) 
+ * e sugerem a solução correta (ex: "Nossos códigos vão de 1 a 10"), em vez de apenas 
+ * fechar o programa.
+ */
+    using System;
 
 namespace IhcuxLista01
 {
